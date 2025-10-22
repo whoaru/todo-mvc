@@ -1,0 +1,9 @@
+CREATE DATABASE todo_mvc;
+USE todo_mvc;
+CREATE TABLE tasks (
+ id INT AUTO_INCREMENT PRIMARY KEY,
+ title VARCHAR(255) NOT NULL,
+ completed TINYINT(1) DEFAULT 0
+);
+
+
